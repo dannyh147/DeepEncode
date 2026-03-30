@@ -1,0 +1,20 @@
+.DS_Store
+
+# Project datasets and other large local assets
+data/
+
+# Local Python environments
+venv/
+.venv/
+venv_deep_encoder/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Local editor / agent metadata
+.claude
+.codex
